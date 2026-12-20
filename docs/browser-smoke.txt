@@ -1,0 +1,1 @@
+Interactive Chromium smoke: NOT COMPLETED. Playwright attempted to launch the installed /usr/bin/chromium wrapper. The wrapper failed: "/usr/lib/chromium/chromium: not found" (exit code 127). No page interaction or screenshot was verified. See http-smoke.txt for the separately executed HTTP end-to-end smoke test with mocked Ollama.

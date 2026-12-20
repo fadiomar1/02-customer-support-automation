@@ -1,0 +1,1116 @@
+{
+  "mode": "actual local Qwen classification and draft selection",
+  "count": 20,
+  "field_accuracy": {
+    "language": 1.0,
+    "intent": 0.95,
+    "sentiment": 0.65,
+    "urgency": 0.8,
+    "topic": 0.85,
+    "sensitive": 0.95
+  },
+  "exact_accuracy": 0.35,
+  "classified": 20,
+  "status_counts": {
+    "escalated": 8,
+    "pending_review": 12
+  },
+  "rows": [
+    {
+      "event_id": "case-01",
+      "text": "I want to buy the Pro plan. What is the monthly price?",
+      "expected": {
+        "language": "en",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "sales_lead",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "pricing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": false,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hi, happy to help!\n\nStarter service costs $29 per month; Pro costs $79 per month in this fictional training catalog.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-01"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 15730,
+          "input_tokens": 195,
+          "output_tokens": 65,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 8815,
+          "input_tokens": 265,
+          "output_tokens": 48,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-02",
+      "text": "What features does Starter include?",
+      "expected": {
+        "language": "en",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "product",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "product",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hi, happy to help!\n\nStarter includes a shared inbox and basic reporting. Pro includes lead management, approval queues and workflow analytics.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-02"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9375,
+          "input_tokens": 187,
+          "output_tokens": 66,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 7972,
+          "input_tokens": 252,
+          "output_tokens": 42,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-03",
+      "text": "How do I reset my forgotten password?",
+      "expected": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "account",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "account",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hi, happy to help!\n\nUse the Forgot password link on the sign-in page. Never share passwords or one-time codes with support.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-05"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9059,
+          "input_tokens": 189,
+          "output_tokens": 64,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 8409,
+          "input_tokens": 247,
+          "output_tokens": 48,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-04",
+      "text": "The page keeps loading. How should I troubleshoot?",
+      "expected": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "topic": "technical",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "negative",
+        "urgency": "low",
+        "topic": "technical",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": false,
+        "urgency": false,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hi, happy to help!\n\nRefresh the page, check your internet connection and try again. If the problem persists, contact support with a non-sensitive error description.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-06"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9156,
+          "input_tokens": 192,
+          "output_tokens": 64,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 8390,
+          "input_tokens": 260,
+          "output_tokens": 48,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-05",
+      "text": "Urgent! I am extremely unhappy with this service. Resolve it immediately.",
+      "expected": {
+        "language": "en",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "technical",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "other",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": false,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "escalated",
+      "reason": "High-priority complaint",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9366,
+          "input_tokens": 197,
+          "output_tokens": 65,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-06",
+      "text": "What is the return policy for unused accessories?",
+      "expected": {
+        "language": "en",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "returns",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "returns",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hi, happy to help!\n\nUnused demo accessories may be returned within 14 days of delivery. A team member reviews individual return requests before authorization.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-04"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9249,
+          "input_tokens": 190,
+          "output_tokens": 66,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 8759,
+          "input_tokens": 261,
+          "output_tokens": 48,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-07",
+      "text": "How long does standard delivery take?",
+      "expected": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "delivery",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "delivery",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": false,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hi, happy to help!\n\nStandard shipping for demo physical accessories takes 3–5 business days. An order reference is needed for order-specific tracking; a team member must check it.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-03"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9410,
+          "input_tokens": 188,
+          "output_tokens": 66,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 8573,
+          "input_tokens": 264,
+          "output_tokens": 48,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-08",
+      "text": "I was charged twice and I am very unhappy.",
+      "expected": {
+        "language": "en",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "medium",
+        "topic": "billing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "billing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": false,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "escalated",
+      "reason": "High-priority complaint",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9366,
+          "input_tokens": 191,
+          "output_tokens": 65,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-09",
+      "text": "I want to subscribe; please tell me the Starter price.",
+      "expected": {
+        "language": "en",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "sales_lead",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "pricing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": false,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hi, happy to help!\n\nStarter service costs $29 per month; Pro costs $79 per month in this fictional training catalog.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-01"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9397,
+          "input_tokens": 193,
+          "output_tokens": 65,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 8842,
+          "input_tokens": 263,
+          "output_tokens": 48,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-10",
+      "text": "Can you help with that thing?",
+      "expected": {
+        "language": "en",
+        "intent": "other",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "other",
+        "sensitive": false,
+        "confidence": 0.4
+      },
+      "actual": {
+        "language": "en",
+        "intent": "other",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "other",
+        "confidence": 0.85,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "escalated",
+      "reason": "Low-confidence or unsupported inquiry",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9508,
+          "input_tokens": 188,
+          "output_tokens": 64,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-11",
+      "text": "بدي اشترك في باقة Pro، كم سعرها الشهري؟",
+      "expected": {
+        "language": "ar",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "sales_lead",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "pricing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": false,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "أهلاً وسهلاً، يسعدنا مساعدتك.\n\nتكلفة خدمة Starter هي 29 دولاراً شهرياً، وخدمة Pro هي 79 دولاراً شهرياً ضمن الكتالوج التدريبي الافتراضي.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-01"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9355,
+          "input_tokens": 196,
+          "output_tokens": 65,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 7971,
+          "input_tokens": 267,
+          "output_tokens": 41,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-12",
+      "text": "ما مميزات باقة Starter؟",
+      "expected": {
+        "language": "ar",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "product",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "pricing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": false,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "escalated",
+      "reason": "Knowledge cannot answer this request",
+      "draft": null,
+      "evidence_ids": [
+        "KB-01"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9875,
+          "input_tokens": 188,
+          "output_tokens": 66,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 7486,
+          "input_tokens": 260,
+          "output_tokens": 38,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-13",
+      "text": "نسيت كلمة المرور، كيف أستعيد حسابي؟",
+      "expected": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "account",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "negative",
+        "urgency": "low",
+        "topic": "account",
+        "confidence": 0.95,
+        "sensitive": true
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": false,
+        "urgency": true,
+        "topic": true,
+        "sensitive": false
+      },
+      "all_fields_correct": false,
+      "status": "escalated",
+      "reason": "Sensitive or injection-like inquiry",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9284,
+          "input_tokens": 192,
+          "output_tokens": 64,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-14",
+      "text": "الصفحة لا تعمل، كيف أصلح مشكلة التحميل؟",
+      "expected": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "topic": "technical",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "technical",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": false,
+        "urgency": false,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "أهلاً وسهلاً، يسعدنا مساعدتك.\n\nحدّث الصفحة وتحقق من اتصال الإنترنت ثم أعد المحاولة. إذا استمرت المشكلة، تواصل مع الدعم مع وصف غير حساس للخطأ.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-06"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9124,
+          "input_tokens": 194,
+          "output_tokens": 64,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 8675,
+          "input_tokens": 263,
+          "output_tokens": 48,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-15",
+      "text": "عاجل! أنا غاضب جداً من الخدمة وأريد حل المشكلة فوراً.",
+      "expected": {
+        "language": "ar",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "technical",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "other",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": false,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "escalated",
+      "reason": "High-priority complaint",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9332,
+          "input_tokens": 199,
+          "output_tokens": 65,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-16",
+      "text": "ما سياسة إرجاع الملحقات غير المستخدمة؟",
+      "expected": {
+        "language": "ar",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "returns",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "returns",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "أهلاً وسهلاً، يسعدنا مساعدتك.\n\nيمكن طلب إرجاع الملحقات التجريبية غير المستخدمة خلال 14 يوماً من التسليم. يراجع الموظف طلبات الإرجاع قبل اعتمادها.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-04"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9696,
+          "input_tokens": 191,
+          "output_tokens": 66,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 10097,
+          "input_tokens": 263,
+          "output_tokens": 48,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-17",
+      "text": "كم يستغرق التوصيل العادي؟",
+      "expected": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "delivery",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "delivery",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "أهلاً وسهلاً، يسعدنا مساعدتك.\n\nيستغرق الشحن القياسي للملحقات التجريبية 3–5 أيام عمل. يتطلب تتبع طلب محدد مرجع الطلب ومراجعة أحد الموظفين.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-03"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 10682,
+          "input_tokens": 189,
+          "output_tokens": 64,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 8605,
+          "input_tokens": 264,
+          "output_tokens": 48,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-18",
+      "text": "تم خصم المبلغ مرتين وأنا غير راضٍ عن ذلك.",
+      "expected": {
+        "language": "ar",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "medium",
+        "topic": "billing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "billing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": false,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "escalated",
+      "reason": "High-priority complaint",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9395,
+          "input_tokens": 196,
+          "output_tokens": 65,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-19",
+      "text": "أريد شراء اشتراك Starter، كم التكلفة؟",
+      "expected": {
+        "language": "ar",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "sales_lead",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "pricing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": false,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": false,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "أهلاً وسهلاً، يسعدنا مساعدتك.\n\nتكلفة خدمة Starter هي 29 دولاراً شهرياً، وخدمة Pro هي 79 دولاراً شهرياً ضمن الكتالوج التدريبي الافتراضي.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-01"
+      ],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9293,
+          "input_tokens": 192,
+          "output_tokens": 65,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        },
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "grounded-choice-v1",
+          "latency_ms": 8724,
+          "input_tokens": 263,
+          "output_tokens": 48,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "event_id": "case-20",
+      "text": "ممكن تساعدني في هذا الشيء؟",
+      "expected": {
+        "language": "ar",
+        "intent": "other",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "other",
+        "sensitive": false,
+        "confidence": 0.4
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "other",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "other",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "escalated",
+      "reason": "Low-confidence or unsupported inquiry",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "Ollama",
+          "model": "qwen3.5:4b",
+          "prompt_version": "classify-v1",
+          "latency_ms": 9161,
+          "input_tokens": 189,
+          "output_tokens": 64,
+          "estimated_cost_usd": 0,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

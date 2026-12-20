@@ -1,0 +1,140 @@
+[
+  {
+    "id": "KB-01",
+    "topic": "pricing",
+    "title": "Demo pricing",
+    "en": "Starter service costs $29 per month; Pro costs $79 per month in this fictional training catalog.",
+    "ar": "تكلفة خدمة Starter هي 29 دولاراً شهرياً، وخدمة Pro هي 79 دولاراً شهرياً ضمن الكتالوج التدريبي الافتراضي.",
+    "keywords": [
+      "price",
+      "pricing",
+      "plan",
+      "quote",
+      "subscription",
+      "cost",
+      "demo",
+      "سعر",
+      "اسعار",
+      "أسعار",
+      "باقة",
+      "اشتراك",
+      "عرض",
+      "تكلفة"
+    ]
+  },
+  {
+    "id": "KB-02",
+    "topic": "product",
+    "title": "Product features",
+    "en": "Starter includes a shared inbox and basic reporting. Pro includes lead management, approval queues and workflow analytics.",
+    "ar": "تتضمن باقة Starter صندوق وارد مشترك وتقارير أساسية. وتتضمن Pro إدارة العملاء المحتملين وقوائم الموافقات وتحليلات سير العمل.",
+    "keywords": [
+      "product",
+      "features",
+      "starter",
+      "pro",
+      "feature",
+      "plan",
+      "product",
+      "inquiry",
+      "مزايا",
+      "خصائص",
+      "منتج",
+      "مميزات"
+    ]
+  },
+  {
+    "id": "KB-03",
+    "topic": "delivery",
+    "title": "Delivery information",
+    "en": "Standard shipping for demo physical accessories takes 3–5 business days. An order reference is needed for order-specific tracking; a team member must check it.",
+    "ar": "يستغرق الشحن القياسي للملحقات التجريبية 3–5 أيام عمل. يتطلب تتبع طلب محدد مرجع الطلب ومراجعة أحد الموظفين.",
+    "keywords": [
+      "shipping",
+      "delivery",
+      "track",
+      "order",
+      "tracking",
+      "شحن",
+      "توصيل",
+      "تتبع",
+      "طلب"
+    ]
+  },
+  {
+    "id": "KB-04",
+    "topic": "returns",
+    "title": "Return policy",
+    "en": "Unused demo accessories may be returned within 14 days of delivery. A team member reviews individual return requests before authorization.",
+    "ar": "يمكن طلب إرجاع الملحقات التجريبية غير المستخدمة خلال 14 يوماً من التسليم. يراجع الموظف طلبات الإرجاع قبل اعتمادها.",
+    "keywords": [
+      "return",
+      "refund",
+      "exchange",
+      "returns",
+      "استرجاع",
+      "إرجاع",
+      "استرداد",
+      "تبديل"
+    ]
+  },
+  {
+    "id": "KB-05",
+    "topic": "account",
+    "title": "Password reset",
+    "en": "Use the Forgot password link on the sign-in page. Never share passwords or one-time codes with support.",
+    "ar": "استخدم رابط نسيت كلمة المرور في صفحة تسجيل الدخول. لا تشارك كلمة المرور أو رموز التحقق مع الدعم.",
+    "keywords": [
+      "password",
+      "reset",
+      "login",
+      "sign",
+      "in",
+      "كلمة",
+      "مرور",
+      "تسجيل",
+      "دخول",
+      "نسيت",
+      "حساب"
+    ]
+  },
+  {
+    "id": "KB-06",
+    "topic": "technical",
+    "title": "Basic troubleshooting",
+    "en": "Refresh the page, check your internet connection and try again. If the problem persists, contact support with a non-sensitive error description.",
+    "ar": "حدّث الصفحة وتحقق من اتصال الإنترنت ثم أعد المحاولة. إذا استمرت المشكلة، تواصل مع الدعم مع وصف غير حساس للخطأ.",
+    "keywords": [
+      "error",
+      "crash",
+      "loading",
+      "connection",
+      "troubleshoot",
+      "refresh",
+      "bug",
+      "مشكلة",
+      "خطأ",
+      "تحميل",
+      "تعطل",
+      "اتصال"
+    ]
+  },
+  {
+    "id": "KB-07",
+    "topic": "billing",
+    "title": "Billing policy",
+    "en": "A billing specialist must review individual charges. Never send full card numbers, CVV codes or banking passwords.",
+    "ar": "يجب أن يراجع مختص الفوترة الرسوم الفردية. لا ترسل أرقام البطاقات الكاملة أو رموز CVV أو كلمات مرور البنك.",
+    "keywords": [
+      "billing",
+      "invoice",
+      "charge",
+      "payment",
+      "fees",
+      "فاتورة",
+      "دفع",
+      "رسوم",
+      "خصم"
+    ]
+  }
+]

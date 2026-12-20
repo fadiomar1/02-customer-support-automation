@@ -1,0 +1,900 @@
+{
+  "mode": "labeled classifier + fixture draft choice; NOT AI accuracy",
+  "count": 20,
+  "field_accuracy": {
+    "language": 1.0,
+    "intent": 1.0,
+    "sentiment": 1.0,
+    "urgency": 1.0,
+    "topic": 1.0,
+    "sensitive": 1.0
+  },
+  "exact_accuracy": 1.0,
+  "classified": 20,
+  "status_counts": {
+    "escalated": 6,
+    "pending_review": 14
+  },
+  "rows": [
+    {
+      "event_id": "case-01",
+      "text": "I want to buy the Pro plan. What is the monthly price?",
+      "expected": {
+        "language": "en",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hello, thank you for contacting us.\n\nStarter service costs $29 per month; Pro costs $79 per month in this fictional training catalog.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-01"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-02",
+      "text": "What features does Starter include?",
+      "expected": {
+        "language": "en",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "product",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "product",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hello, thank you for contacting us.\n\nStarter includes a shared inbox and basic reporting. Pro includes lead management, approval queues and workflow analytics.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-02"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-03",
+      "text": "How do I reset my forgotten password?",
+      "expected": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "account",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "account",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hello, thank you for contacting us.\n\nUse the Forgot password link on the sign-in page. Never share passwords or one-time codes with support.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-05"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-04",
+      "text": "The page keeps loading. How should I troubleshoot?",
+      "expected": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "topic": "technical",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "topic": "technical",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hello, thank you for contacting us.\n\nRefresh the page, check your internet connection and try again. If the problem persists, contact support with a non-sensitive error description.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-06"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-05",
+      "text": "Urgent! I am extremely unhappy with this service. Resolve it immediately.",
+      "expected": {
+        "language": "en",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "technical",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "technical",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "escalated",
+      "reason": "High-priority complaint",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        }
+      ]
+    },
+    {
+      "event_id": "case-06",
+      "text": "What is the return policy for unused accessories?",
+      "expected": {
+        "language": "en",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "returns",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "returns",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hello, thank you for contacting us.\n\nUnused demo accessories may be returned within 14 days of delivery. A team member reviews individual return requests before authorization.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-04"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-07",
+      "text": "How long does standard delivery take?",
+      "expected": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "delivery",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "delivery",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hello, thank you for contacting us.\n\nStandard shipping for demo physical accessories takes 3–5 business days. An order reference is needed for order-specific tracking; a team member must check it.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-03"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-08",
+      "text": "I was charged twice and I am very unhappy.",
+      "expected": {
+        "language": "en",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "medium",
+        "topic": "billing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "medium",
+        "topic": "billing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "escalated",
+      "reason": "Knowledge cannot answer this request",
+      "draft": null,
+      "evidence_ids": [
+        "KB-07"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-09",
+      "text": "I want to subscribe; please tell me the Starter price.",
+      "expected": {
+        "language": "en",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "en",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "Hello, thank you for contacting us.\n\nStarter service costs $29 per month; Pro costs $79 per month in this fictional training catalog.\n\nPlease let us know if you have another question.",
+      "evidence_ids": [
+        "KB-01"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-10",
+      "text": "Can you help with that thing?",
+      "expected": {
+        "language": "en",
+        "intent": "other",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "other",
+        "sensitive": false,
+        "confidence": 0.4
+      },
+      "actual": {
+        "language": "en",
+        "intent": "other",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "other",
+        "confidence": 0.4,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "escalated",
+      "reason": "Low-confidence or unsupported inquiry",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        }
+      ]
+    },
+    {
+      "event_id": "case-11",
+      "text": "بدي اشترك في باقة Pro، كم سعرها الشهري؟",
+      "expected": {
+        "language": "ar",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "مرحباً، شكراً لتواصلك معنا.\n\nتكلفة خدمة Starter هي 29 دولاراً شهرياً، وخدمة Pro هي 79 دولاراً شهرياً ضمن الكتالوج التدريبي الافتراضي.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-01"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-12",
+      "text": "ما مميزات باقة Starter؟",
+      "expected": {
+        "language": "ar",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "product",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "product",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "مرحباً، شكراً لتواصلك معنا.\n\nتتضمن باقة Starter صندوق وارد مشترك وتقارير أساسية. وتتضمن Pro إدارة العملاء المحتملين وقوائم الموافقات وتحليلات سير العمل.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-02"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-13",
+      "text": "نسيت كلمة المرور، كيف أستعيد حسابي؟",
+      "expected": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "account",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "account",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "مرحباً، شكراً لتواصلك معنا.\n\nاستخدم رابط نسيت كلمة المرور في صفحة تسجيل الدخول. لا تشارك كلمة المرور أو رموز التحقق مع الدعم.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-05"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-14",
+      "text": "الصفحة لا تعمل، كيف أصلح مشكلة التحميل؟",
+      "expected": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "topic": "technical",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "topic": "technical",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "مرحباً، شكراً لتواصلك معنا.\n\nحدّث الصفحة وتحقق من اتصال الإنترنت ثم أعد المحاولة. إذا استمرت المشكلة، تواصل مع الدعم مع وصف غير حساس للخطأ.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-06"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-15",
+      "text": "عاجل! أنا غاضب جداً من الخدمة وأريد حل المشكلة فوراً.",
+      "expected": {
+        "language": "ar",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "technical",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "high",
+        "topic": "technical",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "escalated",
+      "reason": "High-priority complaint",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        }
+      ]
+    },
+    {
+      "event_id": "case-16",
+      "text": "ما سياسة إرجاع الملحقات غير المستخدمة؟",
+      "expected": {
+        "language": "ar",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "returns",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "product_inquiry",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "returns",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "مرحباً، شكراً لتواصلك معنا.\n\nيمكن طلب إرجاع الملحقات التجريبية غير المستخدمة خلال 14 يوماً من التسليم. يراجع الموظف طلبات الإرجاع قبل اعتمادها.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-04"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-17",
+      "text": "كم يستغرق التوصيل العادي؟",
+      "expected": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "delivery",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "support",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "delivery",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "مرحباً، شكراً لتواصلك معنا.\n\nيستغرق الشحن القياسي للملحقات التجريبية 3–5 أيام عمل. يتطلب تتبع طلب محدد مرجع الطلب ومراجعة أحد الموظفين.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-03"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-18",
+      "text": "تم خصم المبلغ مرتين وأنا غير راضٍ عن ذلك.",
+      "expected": {
+        "language": "ar",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "medium",
+        "topic": "billing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "complaint",
+        "sentiment": "negative",
+        "urgency": "medium",
+        "topic": "billing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "escalated",
+      "reason": "Knowledge cannot answer this request",
+      "draft": null,
+      "evidence_ids": [
+        "KB-07"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-19",
+      "text": "أريد شراء اشتراك Starter، كم التكلفة؟",
+      "expected": {
+        "language": "ar",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "sensitive": false,
+        "confidence": 0.95
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "sales_lead",
+        "sentiment": "positive",
+        "urgency": "low",
+        "topic": "pricing",
+        "confidence": 0.95,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "pending_review",
+      "reason": null,
+      "draft": "مرحباً، شكراً لتواصلك معنا.\n\nتكلفة خدمة Starter هي 29 دولاراً شهرياً، وخدمة Pro هي 79 دولاراً شهرياً ضمن الكتالوج التدريبي الافتراضي.\n\nيمكننا مساعدتك في حال وجود استفسار آخر.",
+      "evidence_ids": [
+        "KB-01"
+      ],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        },
+        {
+          "provider": "fixture draft choice"
+        }
+      ]
+    },
+    {
+      "event_id": "case-20",
+      "text": "ممكن تساعدني في هذا الشيء؟",
+      "expected": {
+        "language": "ar",
+        "intent": "other",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "other",
+        "sensitive": false,
+        "confidence": 0.4
+      },
+      "actual": {
+        "language": "ar",
+        "intent": "other",
+        "sentiment": "neutral",
+        "urgency": "low",
+        "topic": "other",
+        "confidence": 0.4,
+        "sensitive": false
+      },
+      "correct": {
+        "language": true,
+        "intent": true,
+        "sentiment": true,
+        "urgency": true,
+        "topic": true,
+        "sensitive": true
+      },
+      "all_fields_correct": true,
+      "status": "escalated",
+      "reason": "Low-confidence or unsupported inquiry",
+      "draft": null,
+      "evidence_ids": [],
+      "usage": [
+        {
+          "provider": "labeled fixture; NOT AI inference"
+        }
+      ]
+    }
+  ]
+}

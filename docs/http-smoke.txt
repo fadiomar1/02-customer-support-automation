@@ -1,0 +1,9 @@
+HTTP smoke: actual Next.js and FastAPI servers; mocked Ollama HTTP server, not real inference
+Frontend HTML: OK
+Inbound to Qwen mock via HTTP and grounded draft: OK
+Duplicate event: OK
+Approval and sandbox outbound: OK
+Metrics and lead pipeline: OK
+Audit: OK
+Bearer token and cross-origin checks: OK
+All HTTP smoke assertions passed.

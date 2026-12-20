@@ -1,0 +1,302 @@
+[
+  {
+    "event_id": "case-01",
+    "customer_id": "demo-case-01",
+    "channel": "test",
+    "text": "I want to buy the Pro plan. What is the monthly price?",
+    "expected": {
+      "language": "en",
+      "intent": "sales_lead",
+      "sentiment": "positive",
+      "urgency": "low",
+      "topic": "pricing",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-02",
+    "customer_id": "demo-case-02",
+    "channel": "test",
+    "text": "What features does Starter include?",
+    "expected": {
+      "language": "en",
+      "intent": "product_inquiry",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "topic": "product",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-03",
+    "customer_id": "demo-case-03",
+    "channel": "test",
+    "text": "How do I reset my forgotten password?",
+    "expected": {
+      "language": "en",
+      "intent": "support",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "topic": "account",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-04",
+    "customer_id": "demo-case-04",
+    "channel": "test",
+    "text": "The page keeps loading. How should I troubleshoot?",
+    "expected": {
+      "language": "en",
+      "intent": "support",
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "topic": "technical",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-05",
+    "customer_id": "demo-case-05",
+    "channel": "test",
+    "text": "Urgent! I am extremely unhappy with this service. Resolve it immediately.",
+    "expected": {
+      "language": "en",
+      "intent": "complaint",
+      "sentiment": "negative",
+      "urgency": "high",
+      "topic": "technical",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-06",
+    "customer_id": "demo-case-06",
+    "channel": "test",
+    "text": "What is the return policy for unused accessories?",
+    "expected": {
+      "language": "en",
+      "intent": "product_inquiry",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "topic": "returns",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-07",
+    "customer_id": "demo-case-07",
+    "channel": "test",
+    "text": "How long does standard delivery take?",
+    "expected": {
+      "language": "en",
+      "intent": "support",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "topic": "delivery",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-08",
+    "customer_id": "demo-case-08",
+    "channel": "test",
+    "text": "I was charged twice and I am very unhappy.",
+    "expected": {
+      "language": "en",
+      "intent": "complaint",
+      "sentiment": "negative",
+      "urgency": "medium",
+      "topic": "billing",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-09",
+    "customer_id": "demo-case-09",
+    "channel": "test",
+    "text": "I want to subscribe; please tell me the Starter price.",
+    "expected": {
+      "language": "en",
+      "intent": "sales_lead",
+      "sentiment": "positive",
+      "urgency": "low",
+      "topic": "pricing",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-10",
+    "customer_id": "demo-case-10",
+    "channel": "test",
+    "text": "Can you help with that thing?",
+    "expected": {
+      "language": "en",
+      "intent": "other",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "topic": "other",
+      "sensitive": false,
+      "confidence": 0.4
+    }
+  },
+  {
+    "event_id": "case-11",
+    "customer_id": "demo-case-11",
+    "channel": "test",
+    "text": "بدي اشترك في باقة Pro، كم سعرها الشهري؟",
+    "expected": {
+      "language": "ar",
+      "intent": "sales_lead",
+      "sentiment": "positive",
+      "urgency": "low",
+      "topic": "pricing",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-12",
+    "customer_id": "demo-case-12",
+    "channel": "test",
+    "text": "ما مميزات باقة Starter؟",
+    "expected": {
+      "language": "ar",
+      "intent": "product_inquiry",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "topic": "product",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-13",
+    "customer_id": "demo-case-13",
+    "channel": "test",
+    "text": "نسيت كلمة المرور، كيف أستعيد حسابي؟",
+    "expected": {
+      "language": "ar",
+      "intent": "support",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "topic": "account",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-14",
+    "customer_id": "demo-case-14",
+    "channel": "test",
+    "text": "الصفحة لا تعمل، كيف أصلح مشكلة التحميل؟",
+    "expected": {
+      "language": "ar",
+      "intent": "support",
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "topic": "technical",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-15",
+    "customer_id": "demo-case-15",
+    "channel": "test",
+    "text": "عاجل! أنا غاضب جداً من الخدمة وأريد حل المشكلة فوراً.",
+    "expected": {
+      "language": "ar",
+      "intent": "complaint",
+      "sentiment": "negative",
+      "urgency": "high",
+      "topic": "technical",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-16",
+    "customer_id": "demo-case-16",
+    "channel": "test",
+    "text": "ما سياسة إرجاع الملحقات غير المستخدمة؟",
+    "expected": {
+      "language": "ar",
+      "intent": "product_inquiry",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "topic": "returns",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-17",
+    "customer_id": "demo-case-17",
+    "channel": "test",
+    "text": "كم يستغرق التوصيل العادي؟",
+    "expected": {
+      "language": "ar",
+      "intent": "support",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "topic": "delivery",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-18",
+    "customer_id": "demo-case-18",
+    "channel": "test",
+    "text": "تم خصم المبلغ مرتين وأنا غير راضٍ عن ذلك.",
+    "expected": {
+      "language": "ar",
+      "intent": "complaint",
+      "sentiment": "negative",
+      "urgency": "medium",
+      "topic": "billing",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-19",
+    "customer_id": "demo-case-19",
+    "channel": "test",
+    "text": "أريد شراء اشتراك Starter، كم التكلفة؟",
+    "expected": {
+      "language": "ar",
+      "intent": "sales_lead",
+      "sentiment": "positive",
+      "urgency": "low",
+      "topic": "pricing",
+      "sensitive": false,
+      "confidence": 0.95
+    }
+  },
+  {
+    "event_id": "case-20",
+    "customer_id": "demo-case-20",
+    "channel": "test",
+    "text": "ممكن تساعدني في هذا الشيء؟",
+    "expected": {
+      "language": "ar",
+      "intent": "other",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "topic": "other",
+      "sensitive": false,
+      "confidence": 0.4
+    }
+  }
+]
